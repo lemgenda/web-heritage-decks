@@ -5,7 +5,7 @@ declare(strict_types=1);
  * Heritage Decks contact endpoint.
  * Requires PHP 7.4+ with mail() configured by the hosting provider.
  */
-const RECIPIENT = 'lem.treursic@gmail.com';
+const RECIPIENT = 'milandragovic@net.hr';
 const SENDER = 'contact@heritage-decks.com';
 const MAX_BODY_BYTES = 20000;
 const RATE_LIMIT = 3;
