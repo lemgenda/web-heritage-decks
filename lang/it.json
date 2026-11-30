@@ -58,8 +58,8 @@
       "description": "Rilievo digitale sub-millimetrico delle geometrie del ponte, azzerando gli errori delle dime manuali e garantendo una prefabbricazione impeccabile."
     },
     "refit": {
-      "title": "Refit e Ripristino Coperte",
-      "description": "Rimozione completa del vecchio teak, livellamento del ponte, rifacimento dei comenti, levigatura di precisione e ripristino strutturale."
+      "title": "Refit e restauro dei ponti esistenti",
+      "description": "Rimozione completa del teak esistente, livellamento del ponte, rifacimento delle fughe, levigatura di precisione e ripristino strutturale secondo gli standard del costruttore."
     },
     "carpentry": {
       "title": "Falegnameria Nautica Artigianale",
@@ -193,7 +193,7 @@
     "serviceLabel": "Servizio Richiesto",
     "serviceDefault": "Seleziona un servizio...",
     "serviceOpt1": "Nuova Coperta in Teak Completa",
-    "serviceOpt2": "Refit e Ripristino Ponte Esistente",
+    "serviceOpt2": "Refit e restauro del ponte esistente",
     "serviceOpt3": "Scansione Laser 3D e Digitalizzazione",
     "serviceOpt4": "Falegnameria su Misura / Tavolo / Plancetta",
     "messageLabel": "Descrizione del Progetto",

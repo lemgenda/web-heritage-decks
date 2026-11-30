@@ -57,8 +57,8 @@
       "description": "Submillimeter-genaue digitale Erfassung der Schiffsgeometrie, die Fehler manueller Schablonen eliminiert."
     },
     "refit": {
-      "title": "Refit & Erneuerung Bestehender Decks",
-      "description": "Vollständige Entfernung von altem Teak, Deck-Nivellierung, Fugenerneuerung, Präzisionsschliff und strukturelle Restaurierung auf Werksniveau."
+      "title": "Refit und Restaurierung bestehender Decks",
+      "description": "Vollständiger Ausbau des vorhandenen Teakdecks, Nivellierung des Decks, Erneuerung der Fugen, präziser Schliff und strukturelle Restaurierung nach Herstellervorgaben."
     },
     "carpentry": {
       "title": "Einzigartige Yachtschreinerei",
@@ -191,7 +191,7 @@
     "serviceLabel": "Gewünschte Leistung",
     "serviceDefault": "Leistung auswählen...",
     "serviceOpt1": "Neues Teakdeck",
-    "serviceOpt2": "Deck-Refit & Sanierung",
+    "serviceOpt2": "Deck-Refit und Restaurierung",
     "serviceOpt3": "3D-Laserscanning",
     "serviceOpt4": "Yachtschreinerei / Tisch / Plattform",
     "messageLabel": "Projektbeschreibung",

@@ -58,8 +58,8 @@
       "description": "Sub-millimeter 3D digitizing of yacht deck geometries, eliminating manual measuring errors and ensuring absolute prefabrication accuracy."
     },
     "refit": {
-      "title": "Deck Refit & Restoration",
-      "description": "Complete removal of aged decks, deck leveling, recaulking, precision sanding, and structural renovation to factory-new standards."
+      "title": "Deck Refit and Restoration",
+      "description": "Complete removal of existing teak decking, deck leveling, replacement of caulking seams, precision sanding, and structural restoration to manufacturer specifications."
     },
     "carpentry": {
       "title": "Bespoke Marine Carpentry",
@@ -193,7 +193,7 @@
     "serviceLabel": "Requested Service",
     "serviceDefault": "Select a service...",
     "serviceOpt1": "Complete New Teak Deck",
-    "serviceOpt2": "Teak Deck Refit & Restoration",
+    "serviceOpt2": "Deck Refit and Restoration",
     "serviceOpt3": "3D Laser Scanning & Digitizing",
     "serviceOpt4": "Custom Carpentry / Table / Platform",
     "messageLabel": "Project Description",
