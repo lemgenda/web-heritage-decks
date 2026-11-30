@@ -1,0 +1,9 @@
+Options -Indexes
+
+<FilesMatch "\.(json|log)$">
+  Require all denied
+</FilesMatch>
+
+<Files "contact.php">
+  Require all granted
+</Files>

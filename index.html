@@ -645,7 +645,12 @@
           <div class="contact-form-panel">
             <div id="form-status" class="form-status" role="alert" aria-live="assertive" tabindex="-1"></div>
 
-            <form id="contact-form" action="#" method="POST" novalidate>
+            <form id="contact-form" action="https://heritage-decks.com/api/contact.php" method="POST" novalidate>
+              <!-- Spam-trap field: hidden from people and assistive technology. -->
+              <div class="form-group" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">
+                <label for="website">Leave this field empty</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
               <!-- Name Field (WCAG SC 1.3.5 Identify Input Purpose) -->
               <div class="form-group">
                 <label for="full-name" class="form-label" data-i18n="contact.nameLabel">Full Name *</label>

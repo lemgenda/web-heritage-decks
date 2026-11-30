@@ -3,3 +3,6 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home/heritage/public_html/
     - /bin/cp -R dist/. $DEPLOYPATH
+    - /bin/mkdir -p $DEPLOYPATH/api/.rate-limits
+    - /bin/cp server/contact.php $DEPLOYPATH/api/contact.php
+    - /bin/cp server/.htaccess $DEPLOYPATH/api/.htaccess
